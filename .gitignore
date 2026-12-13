@@ -1,0 +1,14 @@
+# Dart / Pub
+.dart_tool/
+.packages
+build/
+
+# Coverage: lcov is generated locally; SVGs are versioned
+**/coverage/lcov.info
+
+# macOS
+.DS_Store
+
+# IDEs
+.idea/
+*.iml

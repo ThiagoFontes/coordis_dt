@@ -1,0 +1,19 @@
+name: cordis_dt_workspace
+publish_to: none
+
+environment:
+  sdk: ^3.6.0
+
+workspace:
+  - packages/cordis_dt
+  - packages/cordis_dt_timer
+  - packages/cordis_dt_group
+  - packages/cordis_dt_loader
+  - packages/cordis_dt_hmr
+  - packages/cordis_dt_include
+  - packages/cordis_dt_logger_console
+  - packages/create_cordis_dt
+
+dev_dependencies:
+  coverage: ^1.16.0
+  path: ^1.9.0

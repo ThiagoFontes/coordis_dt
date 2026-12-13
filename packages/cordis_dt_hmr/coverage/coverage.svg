@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="150" viewBox="0 0 720 150" role="img" aria-label="Coverage for cordis_dt_hmr: 100%">
+  <rect x="0.5" y="0.5" width="719" height="149" rx="12" fill="#f6f8fa" stroke="#d0d7de"/>
+  <text x="28" y="45" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="600" fill="#24292f">cordis_dt_hmr</text>
+  <text x="692" y="47" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="#1a7f37">100%</text>
+  <text x="28" y="74" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#57606a">65 of 65 lines covered</text>
+  <rect x="28" y="93" width="664" height="14" rx="7" fill="#eaeef2"/>
+  <rect x="28" y="93" width="664.00" height="14" rx="7" fill="#1a7f37"/>
+  <text x="28" y="129" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#57606a">0 lines without coverage</text>
+</svg>

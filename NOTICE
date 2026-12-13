@@ -1,0 +1,23 @@
+cordis_dt
+
+This project is an independent Dart adaptation of Cordis.
+
+Upstream project:
+  Cordis — https://github.com/cordiverse/cordis
+  Copyright (c) 2021-present Shigma
+  Licensed under the MIT License.
+
+Official Cordis plugins adapted by this project:
+  @cordisjs/plugin-group
+  @cordisjs/plugin-timer
+  @cordisjs/plugin-loader
+  @cordisjs/plugin-hmr
+  @cordisjs/plugin-include
+  @cordisjs/plugin-logger-console
+
+These packages are also Copyright (c) Shigma and licensed under the MIT
+License.
+
+The full MIT license text and copyright notices are in the LICENSE file.
+This project is not affiliated with, endorsed by, or maintained by the
+official Cordis project.

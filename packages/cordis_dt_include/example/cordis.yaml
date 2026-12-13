@@ -1,0 +1,7 @@
+- id: greeter
+  plugin: greeter
+  config:
+    greeting: Hello
+  children:
+    - id: audit
+      plugin: audit

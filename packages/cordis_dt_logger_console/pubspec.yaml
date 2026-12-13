@@ -1,0 +1,14 @@
+name: cordis_dt_logger_console
+description: Console exporter for the cordis_dt logger.
+version: 0.9.0
+homepage: https://pub.dev/packages/cordis_dt_logger_console
+resolution: workspace
+
+environment:
+  sdk: ^3.6.0
+
+dependencies:
+  cordis_dt: ^0.9.0
+
+dev_dependencies:
+  test: ^1.26.0

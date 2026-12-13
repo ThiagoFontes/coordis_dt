@@ -1,0 +1,15 @@
+name: create_cordis_dt
+description: Scaffold a new cordis_dt application.
+version: 0.9.0
+homepage: https://pub.dev/packages/create_cordis_dt
+resolution: workspace
+
+environment:
+  sdk: ^3.6.0
+
+dependencies:
+  args: ^2.6.0
+  path: ^1.9.0
+
+dev_dependencies:
+  test: ^1.26.0
