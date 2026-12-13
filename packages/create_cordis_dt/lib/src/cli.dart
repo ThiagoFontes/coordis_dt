@@ -12,7 +12,7 @@ typedef CliPrompt = String Function(String label, String defaultValue);
 typedef CliConfirm = bool Function(String question, bool defaultValue);
 
 const _defaultProjectName = 'cordis_dt_app';
-const _version = '0.9.0';
+const _version = '0.9.1';
 
 /// Runs the `create_cordis_dt` command and returns an exit code.
 Future<int> runCreateCordisDt(

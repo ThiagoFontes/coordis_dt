@@ -4,8 +4,7 @@ import 'dart:io';
 import 'dart:isolate';
 
 import 'package:create_cordis_dt/create_cordis_dt.dart';
-import 'package:create_cordis_dt/src/scaffold.dart'
-    show processFailureMessage;
+import 'package:create_cordis_dt/src/scaffold.dart' show processFailureMessage;
 import 'package:path/path.dart' as p;
 import 'package:test/test.dart';
 
@@ -520,7 +519,7 @@ void main() {
       );
 
       expect(code, 0);
-      expect(out.toString().trim(), 'create_cordis_dt 0.9.0');
+      expect(out.toString().trim(), 'create_cordis_dt 0.9.1');
     });
 
     test('rejects unknown options', () async {
@@ -543,7 +542,8 @@ void main() {
       expect(code, 0);
     });
 
-    test('reads name and confirmation from stdin when a terminal is available', () async {
+    test('reads name and confirmation from stdin when a terminal is available',
+        () async {
       final out = StringBuffer();
       final err = StringBuffer();
 

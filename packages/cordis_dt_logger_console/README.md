@@ -10,8 +10,8 @@ with the official Cordis project.
 
 ```yaml
 dependencies:
-  cordis_dt: ^0.9.0
-  cordis_dt_logger_console: ^0.9.0
+  cordis_dt: ^0.9.1
+  cordis_dt_logger_console: ^0.9.1
 ```
 
 ```dart

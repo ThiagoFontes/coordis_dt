@@ -68,7 +68,7 @@ published versions in the direct dependencies:
 
 ```yaml
 dependencies:
-  cordis_dt: ^0.9.0
+  cordis_dt: ^0.9.1
 
 dependency_overrides:
   cordis_dt:
@@ -76,7 +76,7 @@ dependency_overrides:
 ```
 
 Outside the monorepo, the scaffold uses only the published versions
-(`^0.9.0`).
+(`^0.9.1`).
 
 ## Development
 

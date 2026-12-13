@@ -57,17 +57,17 @@ designed for Dart, without codegen.
 
 ## Installation
 
-The packages are published together at **0.9.0**:
+The packages are published together at **0.9.1**:
 
 ```yaml
 dependencies:
-  cordis_dt: ^0.9.0
-  cordis_dt_timer: ^0.9.0
-  cordis_dt_group: ^0.9.0
-  cordis_dt_loader: ^0.9.0
-  cordis_dt_hmr: ^0.9.0
-  cordis_dt_include: ^0.9.0
-  cordis_dt_logger_console: ^0.9.0
+  cordis_dt: ^0.9.1
+  cordis_dt_timer: ^0.9.1
+  cordis_dt_group: ^0.9.1
+  cordis_dt_loader: ^0.9.1
+  cordis_dt_hmr: ^0.9.1
+  cordis_dt_include: ^0.9.1
+  cordis_dt_logger_console: ^0.9.1
 ```
 
 Add only the packages you need:

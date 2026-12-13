@@ -92,7 +92,7 @@ class Fiber {
   Object? _error;
   StackTrace? _errorStack;
 
-  get _state => ctx.stateInternal;
+  ContextState get _state => ctx.stateInternal;
 
   /// Human-readable fiber name, inherited from ancestors when unnamed.
   String get name {

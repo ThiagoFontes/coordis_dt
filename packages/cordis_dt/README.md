@@ -9,7 +9,7 @@ and is not affiliated with the official Cordis project.
 
 ```yaml
 dependencies:
-  cordis_dt: ^0.9.0
+  cordis_dt: ^0.9.1
 ```
 
 ```dart
