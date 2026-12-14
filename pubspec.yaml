@@ -15,5 +15,5 @@ workspace:
   - packages/create_cordis_dt
 
 dev_dependencies:
-  coverage: ^1.16.0
+  coverage: ^1.16.2
   path: ^1.9.0
