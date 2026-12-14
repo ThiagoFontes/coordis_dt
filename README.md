@@ -826,6 +826,11 @@ dart test
 - Without dynamic imports, the loader takes plugins/factories instead of module
   names.
 
+## Security
+
+See [SECURITY.md](SECURITY.md) for supported versions and private
+vulnerability reporting.
+
 ## License
 
 MIT. See [LICENSE](LICENSE). Provenance is documented in [NOTICE](NOTICE).
