@@ -1,6 +1,6 @@
 name: create_cordis_dt
 description: Scaffold a new cordis_dt application with loader, include, HMR, logger and example plugins.
-version: 0.9.1
+version: 0.9.2
 homepage: https://pub.dev/packages/create_cordis_dt
 resolution: workspace
 

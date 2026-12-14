@@ -519,7 +519,7 @@ void main() {
       );
 
       expect(code, 0);
-      expect(out.toString().trim(), 'create_cordis_dt 0.9.1');
+      expect(out.toString().trim(), 'create_cordis_dt 0.9.2');
     });
 
     test('rejects unknown options', () async {

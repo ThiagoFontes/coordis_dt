@@ -1,6 +1,6 @@
 name: cordis_dt
 description: A Cordis-style plugin framework for Dart with scoped services and lifecycle-managed effects.
-version: 0.9.1
+version: 0.9.2
 homepage: https://pub.dev/packages/cordis_dt
 resolution: workspace
 

@@ -10,10 +10,10 @@ the official Cordis project.
 
 ```yaml
 dependencies:
-  cordis_dt: ^0.9.1
-  cordis_dt_loader: ^0.9.1
-  cordis_dt_hmr: ^0.9.1
-  cordis_dt_include: ^0.9.1
+  cordis_dt: ^0.9.2
+  cordis_dt_loader: ^0.9.2
+  cordis_dt_hmr: ^0.9.2
+  cordis_dt_include: ^0.9.2
 ```
 
 ```dart

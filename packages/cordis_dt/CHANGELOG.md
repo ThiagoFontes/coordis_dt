@@ -1,3 +1,7 @@
+## 0.9.2
+
+- Refresh development dependencies and document the repository security policy.
+
 ## 0.9.1
 
 - Fix the missing return type in Fiber so static analysis is clean.

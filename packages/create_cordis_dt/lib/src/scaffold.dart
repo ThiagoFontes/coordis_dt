@@ -6,7 +6,7 @@ import 'package:path/path.dart' as p;
 import 'templates.dart';
 
 /// Version used when the sibling packages are not available as paths.
-const hostedPackageVersion = '^0.9.1';
+const hostedPackageVersion = '^0.9.2';
 
 final _packageNamePattern = RegExp(r'^[a-z][a-z0-9_]*$');
 

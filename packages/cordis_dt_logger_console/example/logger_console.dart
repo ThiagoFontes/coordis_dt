@@ -14,7 +14,7 @@ Future<void> main() async {
 
   root.logger.level = LoggerLevel.debug;
 
-  root.logger('app').info('started', ['0.9.1']);
+  root.logger('app').info('started', ['0.9.2']);
   root.logger('cache').warn('miss', ['user:42']);
   root.logger.debug('diagnostic detail');
 
